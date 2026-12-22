@@ -1,0 +1,23 @@
+# Only publish the BORA website and its assets from this directory.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/CNAME
+!/index.html
+!/bora_results.html
+!/BORA.pdf
+
+!/figure/
+!/figure/*.png
+!/figure/*.jpg
+!/figure/*.jpeg
+!/figure/*.webp
+!/figure/*.svg
+!/figure/*.pdf
+
+!/experiment/
+!/experiment/*/
+!/experiment/*/*.mov
+!/experiment/*/*.mp4
